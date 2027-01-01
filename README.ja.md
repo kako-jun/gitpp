@@ -11,6 +11,10 @@
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-a3e288e5&format=image" alt="Welcome" align="middle"></a>
 </p>
 
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/navy.webp" width="160" alt="Spare tokens? (idle-agent-hub)"></a>
+</p>
+
 Git Personal Parallel Manager — 100以上のGitリポジトリを1コマンドで管理する。
 
 ## なぜ gitpp なのか
@@ -311,6 +315,25 @@ clone 先に既に `.git` が存在する場合：
 | `.git` あり、remote 一致 | "Already cloned"（Success）— config のみ適用 |
 | `.git` あり、remote 不一致 | "Remote mismatch"（Failed）— 期待値と実際の remote を出力 |
 
+## ドキュメント
+
+- [概要](docs/overview.md)
+- [仕様](docs/spec.md)
+- [ロードマップ](docs/roadmap.md)
+
+## コントリビュート
+
+Issue と Pull Request を歓迎します。コントリビューションは MIT License の下で扱います。
+
+## 作者
+
+kako-jun
+
+- <https://llll-ll.com>
+- <https://github.com/kako-jun>
+
 ## ライセンス
 
-MIT
+MIT License。詳細は [LICENSE](LICENSE) を参照してください。
+
+第三者の素材（コード・フォント・画像・データ）は、それぞれのライセンスに従います。

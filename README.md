@@ -11,6 +11,10 @@
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-a3e288e5&format=image" alt="Welcome" align="middle"></a>
 </p>
 
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/navy.webp" width="160" alt="Spare tokens? (idle-agent-hub)"></a>
+</p>
+
 Git Personal Parallel Manager — manage 100+ Git repos with one command.
 
 ## Why gitpp?
@@ -298,6 +302,25 @@ If the target directory already contains a `.git`:
 | `.git` present, remote matches | "Already cloned" (Success) — config still applied |
 | `.git` present, remote mismatch | "Remote mismatch" (Failed) — shows expected vs actual URL |
 
+## Documentation
+
+- [Overview](docs/overview.md)
+- [Specification](docs/spec.md)
+- [Roadmap](docs/roadmap.md)
+
+## Contributing
+
+Issues and pull requests are welcome. Contributions are under the MIT License.
+
+## Author
+
+kako-jun
+
+- <https://llll-ll.com>
+- <https://github.com/kako-jun>
+
 ## License
 
-MIT
+MIT License. See [LICENSE](LICENSE).
+
+Third-party materials (code, fonts, images, data) remain under their own licenses.
