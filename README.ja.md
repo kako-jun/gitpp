@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-a3e288e5&format=image&theme=github" alt="Visitors" align="middle"></a>
-  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-85dce5c0&format=image" alt="Welcome" align="middle"></a>
+  <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-a3e288e5&format=image" alt="Welcome" align="middle"></a>
 </p>
 
 Git Personal Parallel Manager — 100以上のGitリポジトリを1コマンドで管理する。
