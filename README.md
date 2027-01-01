@@ -138,7 +138,7 @@ your AI assistant for diagnosis:
 ```
 gitpp pull: 98/101 succeeded, 3 failed
 
---- freeza (/Users/you/repos/private/freeza) ---
+--- project-a (/Users/you/repos/private/project-a) ---
   error: Your local changes to the following files would be overwritten by merge:
     src/main.rs
 
